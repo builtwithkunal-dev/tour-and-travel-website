@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+}
+
+/* SECTION */
+
+.packages{
+    padding:60px 8%;
+}
+
+/* HEADING */
+
+.main-txt{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.main-txt h3{
+    font-size:48px;
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.main-txt p{
+    color:#64748b;
+    font-size:18px;
+}
+
+/* GRID */
+
+.card-content{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(330px,1fr));
+
+    gap:35px;
+}
+
+/* CARD */
+
+.row{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.4s;
+    position:relative;
+}
+
+.row:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGE */
+
+.row img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+/* BADGE */
+
+.badge{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#38bdf8;
+    color:white;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+/* BODY */
+
+.card-body{
+    padding:25px;
+}
+
+.card-body h3{
+    font-size:28px;
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+.location{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card-body p{
+    color:#64748b;
+    line-height:1.7;
+}
+
+/* PRICE */
+
+.price{
+    font-size:30px;
+    font-weight:700;
+    margin:25px 0;
+    color:#0f172a;
+}
+
+/* BUTTONS */
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.buttons a{
+    flex:1;
+    text-align:center;
+    text-decoration:none;
+    padding:14px;
+    border-radius:12px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.details-btn{
+    background:#e2e8f0;
+    color:#0f172a;
+}
+
+.details-btn:hover{
+    background:#cbd5e1;
+}
+
+.book-btn{
+    background:#38bdf8;
+    color:white;
+}
+
+.book-btn:hover{
+    background:#0ea5e9;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .packages{
+        padding:100px 5%;
+    }
+
+    .main-txt h3{
+        font-size:38px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+}

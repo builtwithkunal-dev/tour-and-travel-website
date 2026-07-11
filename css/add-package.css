@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+    padding:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.package-form{
+    width:500px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.package-form h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0f172a;
+}
+
+.package-form input,
+.package-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+}
+
+.package-form textarea{
+    height:120px;
+    resize:none;
+}
+
+.package-form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#38bdf8;
+    color:white;
+    border-radius:12px;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.package-form button:hover{
+    background:#0ea5e9;
+}
+
+.message{
+    text-align:center;
+    margin-bottom:20px;
+    color:green;
+}
+.package-form select{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    background:white;
+}

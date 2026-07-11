@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    padding:40px;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* TOP */
+
+.top-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.top-section h1{
+    color:#0f172a;
+}
+
+.top-section form{
+    display:flex;
+    gap:10px;
+}
+
+.top-section input{
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius:10px;
+    width:250px;
+}
+
+.top-section button{
+    padding:12px 18px;
+    border:none;
+    background:#38bdf8;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* TABLE */
+
+.table-container{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table tr th,
+table tr td{
+    padding:16px;
+    border-bottom:1px solid #e2e8f0;
+    text-align:left;
+}
+
+table th{
+    background:#f1f5f9;
+}
+
+/* STATUS */
+
+.booking-status{
+    background:#dbeafe;
+    color:#2563eb;
+    padding:8px 14px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+.payment-status{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:8px 14px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+/* ACTIONS */
+
+.actions{
+    display:flex;
+    gap:10px;
+}
+
+.update-btn{
+    background:#38bdf8;
+    color:white;
+    padding:10px 14px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+    padding:10px 14px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .top-section{
+        flex-direction:column;
+        gap:20px;
+        align-items:flex-start;
+    }
+
+    .top-section form{
+        width:100%;
+    }
+
+    .top-section input{
+        width:100%;
+    }
+}

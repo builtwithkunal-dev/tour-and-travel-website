@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#0f172a;
+    --secondary:#1e293b;
+    --accent:#38bdf8;
+    --white:#ffffff;
+    --light:#f8fafc;
+    --gray:#cbd5e1;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--light);
+}
+
+/* HERO SECTION */
+
+.background{
+    background:
+    linear-gradient(rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)),
+    url('../img/hood-775.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.firstSection{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+/* MAIN CONTENT */
+
+.box-main{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    color:white;
+    padding:60px 0;
+}
+
+.firstHalf{
+    flex:1;
+}
+
+.secondHalf{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+/* HERO IMAGE */
+
+.secondHalf img{
+    width:100%;
+    max-width:450px;
+    border-radius:25px;
+    border:5px solid rgba(255,255,255,0.2);
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.secondHalf img:hover{
+    transform:scale(1.03);
+}
+
+/* TEXT */
+
+.text-big{
+    font-size:70px;
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.text-small{
+    font-size:20px;
+    line-height:1.8;
+    color:#e2e8f0;
+    margin-bottom:35px;
+    max-width:700px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:12px;
+    background:var(--accent);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(56,189,248,0.4);
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    background:#0ea5e9;
+}
+
+.btn a{
+    text-decoration:none;
+    color:white;
+}
+
+/* HERO STATS */
+
+.hero-stats{
+    display:flex;
+    gap:40px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.stat-box h2{
+    font-size:40px;
+    color:var(--accent);
+}
+
+.stat-box p{
+    color:#cbd5e1;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .box-main{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .text-big{
+        font-size:52px;
+    }
+
+    .hero-stats{
+        justify-content:center;
+    }
+}
+
+@media(max-width:768px){
+
+    .text-big{
+        font-size:42px;
+    }
+
+    .text-small{
+        font-size:18px;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+
+    .secondHalf img{
+        max-width:100%;
+    }
+}
+
+@media(max-width:480px){
+
+    .text-big{
+        font-size:34px;
+    }
+
+    .btn{
+        width:100%;
+    }
+}

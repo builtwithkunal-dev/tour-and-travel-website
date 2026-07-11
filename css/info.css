@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#0f172a;
+    --secondary:#1e293b;
+    --accent:#38bdf8;
+    --white:#ffffff;
+    --light:#f8fafc;
+    --gray:#64748b;
+}
+
+body{
+    background:var(--light);
+}
+
+/* MAIN SECTION */
+
+.fullsection{
+    padding:130px 8% 80px;
+    background:
+    linear-gradient(rgba(15,23,42,0.85),
+    rgba(15,23,42,0.85)),
+    url('../img/tourist.jpg');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* SECTION */
+
+.section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+    margin-bottom:90px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:35px;
+    padding:40px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* REVERSE */
+
+.section-Left{
+    flex-direction:row-reverse;
+}
+
+/* TEXT AREA */
+
+.paras{
+    flex:1;
+}
+
+/* TITLE */
+
+.sectionTag{
+    font-size:42px;
+    color:white;
+    margin-bottom:20px;
+    line-height:1.3;
+    font-weight:700;
+}
+
+/* PARAGRAPH */
+
+.sectionSubTag{
+    color:#e2e8f0;
+    font-size:18px;
+    line-height:1.9;
+}
+
+/* IMAGE */
+
+.thumbnail{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.thumbnail img{
+    width:100%;
+    max-width:450px;
+    height:320px;
+    object-fit:cover;
+    border-radius:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    transition:0.5s;
+}
+
+/* HOVER */
+
+.thumbnail img:hover{
+    transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .section,
+    .section-Left{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:768px){
+
+    .fullsection{
+        padding:120px 5% 70px;
+    }
+
+    .section{
+        padding:30px;
+    }
+
+    .sectionTag{
+        font-size:34px;
+    }
+
+    .sectionSubTag{
+        font-size:16px;
+    }
+}
+
+@media(max-width:480px){
+
+    .section{
+        padding:20px;
+    }
+
+    .sectionTag{
+        font-size:28px;
+    }
+
+    .thumbnail img{
+        height:240px;
+    }
+}
